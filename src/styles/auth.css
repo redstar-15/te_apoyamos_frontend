@@ -1,0 +1,105 @@
+.auth-section {
+  width: 100%;
+  min-height: 100vh;
+
+  background-image:
+    linear-gradient(rgba(0,0,0,0.7),
+    rgba(0,0,0,0.7)),
+    url('../public/imagenes/fondo-legal.jpg');
+
+  background-size: cover;
+  background-position: center;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 150px 20px;
+}
+
+.auth-container {
+  width: 100%;
+  max-width: 500px;
+
+  background: rgba(255,255,255,0.08);
+
+  backdrop-filter: blur(10px);
+
+  padding: 50px;
+
+  border-radius: 20px;
+}
+
+.auth-container h1 {
+  color: white;
+
+  text-align: center;
+
+  margin-bottom: 40px;
+
+  font-size: 3rem;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+
+  gap: 20px;
+}
+
+.auth-form input {
+  height: 55px;
+
+  border: 1px solid rgba(255,255,255,0.2);
+
+  background: transparent;
+
+  color: white;
+
+  border-radius: 10px;
+
+  padding-left: 15px;
+
+  font-size: 1rem;
+}
+
+.auth-form input::placeholder {
+  color: rgba(255,255,255,0.7);
+}
+
+.auth-form button {
+  height: 55px;
+
+  border: none;
+
+  background-color: #004aad;
+
+  color: white;
+
+  font-size: 1.1rem;
+  font-weight: bold;
+
+  border-radius: 10px;
+
+  transition: 0.3s;
+}
+
+.auth-form button:hover {
+  background-color: #2563eb;
+}
+
+.auth-message {
+  padding: 15px;
+
+  background-color: rgba(34,197,94,0.2);
+
+  border: 1px solid #22c55e;
+
+  color: #bbf7d0;
+
+  border-radius: 10px;
+
+  text-align: center;
+
+  font-weight: bold;
+}

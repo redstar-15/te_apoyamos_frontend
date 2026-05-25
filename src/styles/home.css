@@ -1,0 +1,235 @@
+.hero {
+  width: 100%;
+  min-height: 100vh;
+  padding-top: 140px;
+
+  background-image:
+    linear-gradient(rgba(0,0,0,0.7),
+    rgba(0,0,0,0.7)),
+    url('../public/imagenes/fondo-legal.jpg');
+
+  background-size: cover;
+  background-position: center;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding-top: 120px;
+
+  position: relative;
+
+
+}
+
+.hero-content {
+  text-align: center;
+
+  color: white;
+
+  z-index: 2;
+ 
+}
+
+.hero-content h1 {
+  font-size: 5rem;
+  font-weight: bold;
+
+  margin-bottom: 20px;
+}
+
+.hero-content p {
+  font-size: 2rem;
+
+  margin-bottom: 50px;
+}
+
+.hero-form {
+  width: 450px;
+
+  margin: auto;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 20px;
+
+  background: rgba(255,255,255,0.08);
+
+  padding: 40px;
+
+  border-radius: 15px;
+
+  backdrop-filter: blur(5px);
+
+  margin-bottom: 50px;
+
+}
+
+.hero-form h3 {
+  margin-bottom: 10px;
+}
+
+.hero-form input {
+  height: 50px;
+
+  border: 1px solid rgba(255,255,255,0.3);
+
+  background: transparent;
+
+  color: white;
+
+  padding-left: 15px;
+
+  border-radius: 10px;
+}
+
+.hero-form input::placeholder {
+  color: rgba(255,255,255,0.7);
+}
+
+.hero-form button {
+  height: 50px;
+
+  border: none;
+
+  background-color: #004aad;
+
+  color: white;
+
+  font-size: 1.1rem;
+  font-weight: bold;
+
+  border-radius: 10px;
+
+  transition: 0.3s;
+}
+
+.hero-form button:hover {
+  background-color: #2563eb;
+}
+
+.about-section {
+
+  margin-top: 50px;
+
+  width: 100%;
+
+  padding: 100px 20px;
+
+  background-color: #111827;
+
+  color: white;
+}
+
+.about-section h2 {
+  font-size: 3rem;
+
+  margin-bottom: 30px;
+}
+
+.about-section p {
+  max-width: 1000px;
+
+  margin: auto;
+
+  font-size: 1.2rem;
+
+  line-height: 2;
+}
+
+.services-section {
+  width: 100%;
+
+  padding: 100px 20px;
+
+  background-color: #f8fafc;
+}
+
+.services-section h2 {
+  font-size: 3rem;
+
+  margin-bottom: 60px;
+
+  color: #002b5b;
+}
+
+.services-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(auto-fit, minmax(300px, 1fr));
+
+  gap: 30px;
+}
+
+.service-card {
+  background: white;
+
+  padding: 40px;
+
+  border-radius: 15px;
+
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+
+  transition: 0.3s;
+}
+
+.service-card:hover {
+  transform: translateY(-10px);
+}
+
+.service-card h4 {
+  color: #002b5b;
+
+  margin-bottom: 20px;
+}
+
+.service-card p {
+  color: #475569;
+
+  line-height: 1.7;
+}
+
+.services-button {
+  display: inline-block;
+
+  margin-top: 50px;
+
+  padding: 15px 35px;
+
+  border: none;
+
+  background-color: #00326a;
+
+  color: white;
+
+  font-size: 1rem;
+  font-weight: bold;
+
+  border-radius: 10px;
+
+  transition: 0.3s;
+}
+
+.services-button:hover {
+  background-color: #004aad;
+}
+
+.mensaje-exito {
+  margin-top: 20px;
+
+  padding: 15px;
+
+  background-color: rgba(34,197,94,0.2);
+
+  border: 1px solid #22c55e;
+
+  color: #bbf7d0;
+
+  border-radius: 10px;
+
+  text-align: center;
+
+  font-weight: bold;
+}

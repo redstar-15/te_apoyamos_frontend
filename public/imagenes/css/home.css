@@ -1,0 +1,20 @@
+header {
+    background-color: #002b5b;
+    color: white;
+    }
+.hero {
+    background: url('https://via.placeholder.com/1600x500') center/cover no-repeat;
+    color: white;
+    text-align: center;
+    padding: 120px 20px;
+    }
+.hero h1 {
+    font-size: 3rem;
+    font-weight: bold;
+    }
+footer {
+    background-color: #002b5b;
+    color: white;
+    padding: 15px 0;
+    text-align: center;
+    }
