@@ -2,6 +2,11 @@ import { Link } from "react-router-dom";
 import "../styles/header.css";
 
 function Header() {
+  const usuarioActivo =
+    JSON.parse(
+      localStorage.getItem("usuarioActivo")
+    );
+
   return (
     <header className="header">
       
@@ -29,13 +34,53 @@ function Header() {
           Profesionales
         </Link>
 
-        <Link to="/login">
-          Iniciar sesión
-        </Link>
+        {
+          usuarioActivo ? (
 
-        <Link to="/register">
-          Registrarse
-        </Link>
+            <>
+
+              <span className="usuario-nombre">
+
+                Hola, {usuarioActivo.nombre}
+
+              </span>
+
+              <button
+                className="logout-btn"
+
+                onClick={() => {
+
+                  localStorage.removeItem(
+                    "usuarioActivo"
+                  );
+
+                  window.location.reload();
+
+                }}
+              >
+
+                Cerrar sesión
+
+              </button>
+
+            </>
+
+          ) : (
+
+            <>
+
+              <Link to="/login">
+                Iniciar sesión
+              </Link>
+
+              <Link to="/register">
+                Registrarse
+              </Link>
+
+            </>
+
+          )
+        }
 
       </nav>
 

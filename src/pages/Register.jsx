@@ -12,9 +12,35 @@ function Register() {
 
   const [mensaje, setMensaje] = useState(false);
 
+  const [password, setPassword] = useState("");
+
+  const [email, setEmail] = useState("");
+
+  const [nombre, setNombre] = useState("");
+
   const handleSubmit = (e) => {
 
     e.preventDefault();
+
+    const usuario = {
+      nombre,
+      email,
+      password
+    };
+
+    console.log(usuario)
+
+    const usuarios= 
+      JSON.parse(
+        localStorage.getItem("usuarios")
+      ) || [];
+
+    usuarios.push(usuario)
+
+    localStorage.setItem(
+      "usuarios",
+      JSON.stringify(usuarios)
+    );
 
     setMensaje(true);
 
@@ -46,18 +72,30 @@ function Register() {
               type="text"
               placeholder="Nombre completo"
               required
+              value={nombre}
+              onChange={(e) =>
+                setNombre(e.target.value)
+              }
             />
 
             <input
               type="email"
               placeholder="Correo electrónico"
               required
+              value={email}
+              onChange={(e) =>
+                setEmail(e.target.value)
+              }
             />
 
             <input
               type="password"
               placeholder="Contraseña"
               required
+              value={password}
+              onChange={(e) =>
+                setPassword(e.target.value)
+              }
             />
 
             <input

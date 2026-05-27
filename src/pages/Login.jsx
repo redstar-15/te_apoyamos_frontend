@@ -12,17 +12,45 @@ function Login() {
 
   const [mensaje, setMensaje] = useState(false);
 
+  const [email, setEmail] = useState("");
+
+  const [password, setPassword] = useState("");
+
   const handleSubmit = (e) => {
 
-        e.preventDefault();
+   e.preventDefault();
+   const usuarios =
+     JSON.parse(
+      localStorage.getItem("usuarios")
+    ) || [];
 
-        setMensaje(true);
+    console.log(usuarios)
+    
+   const usuarioEncontrado =
+    usuarios.find(
+      (usuario) => 
+        usuario.email === email &&
+        usuario.password === password
+    );
 
-        setTimeout(() => {
+        
+   if (usuarioEncontrado){ 
+      setMensaje(true);
+       
+      localStorage.setItem(
+        "usuarioActivo",
+        JSON.stringify(usuarioEncontrado)
+      );
 
-            navigate("/");
+      setTimeout(() => {
+        navigate("/");
+      }, 1500);
 
-        }, 1500);
+    } else {
+          alert("Correo o contraseña incorrectos");
+
+        }
+        
   };
 
   return (
@@ -45,12 +73,20 @@ function Login() {
               type="email"
               placeholder="Correo electrónico"
               required
+              value={email}
+              onChange={(e) =>
+                setEmail(e.target.value)
+              }
             />
 
             <input
               type="password"
               placeholder="Contraseña"
               required
+              value={password}
+              onChange={(e) =>
+                setPassword(e.target.value)
+              }
             />
 
             <button>
